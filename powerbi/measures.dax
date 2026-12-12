@@ -1,0 +1,23 @@
+-- Pharmacy Chain Analytics — DAX measures (synthetic data, fictional chain)
+-- Author: Mahmoud. Paste into Power BI Desktop after loading the star schema.
+
+Revenue = SUM ( fact_sales[revenue_usd] )
+Gross Profit = SUM ( fact_sales[gross_profit_usd] )
+Gross Margin % = DIVIDE ( [Gross Profit], [Revenue] )
+Transactions = DISTINCTCOUNT ( fact_sales[transaction_id] )
+Units Sold = SUM ( fact_sales[quantity] )
+Avg Basket = DIVIDE ( [Revenue], [Transactions] )
+Discount Rate % =
+    DIVIDE ( SUM ( fact_sales[gross_amount_usd] ) - SUM ( fact_sales[net_amount_usd] ),
+             SUM ( fact_sales[gross_amount_usd] ) )
+Return Rate % = DIVIDE ( SUM ( fact_sales[returned] ), COUNTROWS ( fact_sales ) )
+Revenue LY =
+    CALCULATE ( [Revenue], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+Revenue Growth % = DIVIDE ( [Revenue] - [Revenue LY], [Revenue LY] )
+Revenue YTD = TOTALYTD ( [Revenue], dim_date[date] )
+Stockout Days = SUM ( fact_inventory[stockout_days] )
+Write-off Value = SUM ( fact_inventory[writeoff_value_usd] )
+Near-Expiry Value = SUM ( fact_inventory[near_expiry_value_usd] )
+Supplier On-Time % = AVERAGE ( fact_purchase_orders[on_time] )
+Avg Lead Days = AVERAGE ( fact_purchase_orders[actual_lead_days] )
+Avg Fill Rate % = AVERAGE ( fact_purchase_orders[fill_rate] )

@@ -1,0 +1,7 @@
+branch_id,avg_stock_value_usd,stockout_days_total,stockout_sku_months,sku_months,near_expiry_value_dec_usd,writeoff_value_usd,writeoff_units,stockout_rate_pct
+BR01,981.36,258,144,1464,3130.48,8148.91,789,9.84
+BR02,898.06,290,140,1464,3123.85,7692.34,726,9.56
+BR03,766.73,244,132,1464,2616.36,6647.1,652,9.02
+BR04,749.09,276,144,1464,3127.27,6990.62,618,9.84
+BR05,525.5,216,114,1464,2416.73,5493.06,513,7.79
+BR06,667.95,241,123,1464,2540.84,6190.18,558,8.4

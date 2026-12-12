@@ -1,0 +1,37 @@
+staff_id,staff_name,role,branch_id,hire_year,skill_factor
+STF001,Ahmed Aziz,Pharmacist,BR01,2016,0.999
+STF002,Sara Zaki,Pharmacist,BR01,2021,1.045
+STF003,Omar Wahba,Pharmacist,BR01,2018,0.843
+STF004,Nour Samy,Senior Pharmacist,BR01,2022,0.949
+STF005,Karim Hamdy,Pharmacy Assistant,BR01,2017,1.063
+STF006,Mona Reda,Pharmacy Assistant,BR01,2024,1.122
+STF007,Youssef Ibrahim,Pharmacist,BR02,2021,1.042
+STF008,Hana Rashad,Pharmacist,BR02,2018,1.068
+STF009,Tarek Mansour,Pharmacist,BR02,2024,1.01
+STF010,Dalia Saber,Senior Pharmacist,BR02,2024,1.065
+STF011,Mostafa Nasser,Pharmacy Assistant,BR02,2018,1.112
+STF012,Rana Osman,Pharmacy Assistant,BR02,2024,0.934
+STF013,Khaled Kamel,Pharmacist,BR03,2018,0.98
+STF014,Aya Mahmoud,Pharmacist,BR03,2024,0.955
+STF015,Sherif Gaber,Pharmacist,BR03,2022,0.953
+STF016,Layla Shoukry,Senior Pharmacist,BR03,2017,0.909
+STF017,Amr Lotfy,Pharmacy Assistant,BR03,2024,1.096
+STF018,Farida Farouk,Pharmacy Assistant,BR03,2022,1.049
+STF019,Hossam Fathy,Pharmacist,BR04,2022,1.112
+STF020,Mariam Naguib,Pharmacist,BR04,2016,1.101
+STF021,Adel Ali,Pharmacist,BR04,2019,0.957
+STF022,Salma Soliman,Senior Pharmacist,BR04,2017,1.013
+STF023,Wael Adel,Pharmacy Assistant,BR04,2021,1.022
+STF024,Dina Hassan,Pharmacy Assistant,BR04,2022,1.049
+STF025,Ahmed Aziz,Pharmacist,BR05,2024,0.966
+STF026,Sara Zaki,Pharmacist,BR05,2019,0.985
+STF027,Omar Wahba,Pharmacist,BR05,2016,0.9
+STF028,Nour Samy,Senior Pharmacist,BR05,2022,0.98
+STF029,Karim Hamdy,Pharmacy Assistant,BR05,2016,0.989
+STF030,Mona Reda,Pharmacy Assistant,BR05,2021,0.977
+STF031,Youssef Ibrahim,Pharmacist,BR06,2022,1.262
+STF032,Hana Rashad,Pharmacist,BR06,2018,0.868
+STF033,Tarek Mansour,Pharmacist,BR06,2023,0.994
+STF034,Dalia Saber,Senior Pharmacist,BR06,2022,0.991
+STF035,Mostafa Nasser,Pharmacy Assistant,BR06,2021,0.985
+STF036,Rana Osman,Pharmacy Assistant,BR06,2022,0.942

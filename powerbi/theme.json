@@ -1,0 +1,16 @@
+{
+  "name": "Pharmacy Analytics",
+  "dataColors": [
+    "#0E7C7B",
+    "#17365D",
+    "#E8A33D",
+    "#C0392B",
+    "#5DA9A7",
+    "#2E5987",
+    "#F2C572",
+    "#7F8C8D"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#17365D",
+  "tableAccent": "#0E7C7B"
+}

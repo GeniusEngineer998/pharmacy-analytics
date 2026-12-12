@@ -1,0 +1,9 @@
+supplier_id,supplier_name,mean_lead_days,lead_sd_days,reliability
+SUP01,Nile Pharma Distribution,3.0,0.8,0.97
+SUP02,Delta Medical Supply,4.0,1.2,0.95
+SUP03,Cairo Health Logistics,2.5,0.7,0.98
+SUP04,MedBridge Egypt,5.0,1.8,0.92
+SUP05,PharmaLink Trading,3.5,1.0,0.96
+SUP06,Gulf Care Imports,7.0,2.4,0.9
+SUP07,Alexandria Drug Co.,4.5,1.5,0.94
+SUP08,Sina Medical Group,6.0,2.0,0.91

@@ -1,0 +1,9 @@
+supplier_id,orders,avg_lead_days,on_time_pct,avg_fill_rate_pct,order_value_usd,supplier_name
+SUP01,113,3.04,94.7,97.0,704980.45,Nile Pharma Distribution
+SUP02,107,3.85,96.3,94.9,641274.0,Delta Medical Supply
+SUP03,111,2.43,96.4,96.7,759940.0,Cairo Health Logistics
+SUP04,110,5.0,76.4,92.4,679769.73,MedBridge Egypt
+SUP05,110,3.71,92.7,95.9,625920.92,PharmaLink Trading
+SUP06,114,7.19,72.8,90.0,614444.31,Gulf Care Imports
+SUP07,112,4.8,66.1,93.8,615986.59,Alexandria Drug Co.
+SUP08,109,5.99,78.9,91.3,576937.57,Sina Medical Group
